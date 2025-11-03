@@ -1,0 +1,228 @@
+/* ==== General Reset ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: radial-gradient(floralwhite, darkcyan,darkkhaki);
+    color: white;
+    line-height: 1.5;
+}
+.map-section h2{
+  color: aqua;
+  font-size: 25px;
+}
+
+.webpage {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ==== Navbar ==== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkkhaki;
+    padding: 5px;
+}
+
+.navbar img {
+   width: 100px;
+    border-radius: 50%;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: aqua;
+}
+
+/* ==== Layout ==== */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+  align-items: center;
+}
+.row p{
+  text-decoration: none;
+}
+
+.col-2 {
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+}
+
+.col-2 img,
+video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ==== Fleet ==== */
+.fleet-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.fleet-gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ==== Team ==== */
+.team-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.team-member {
+  text-align: center;
+}
+
+.team-member img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ==== Contact Form ==== */
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: darkkhaki;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: aqua;
+}
+
+/* ==== Footer ==== */
+.footer {
+  text-align: center;
+  background-color:darkkhaki;
+  color: white;
+  padding: 20px 0;
+  margin-top: 40px;
+  text-decoration: non;
+}
+
+.footer a {
+  color: aqua;
+  text-decoration: none;
+  margin: 0 10px;
+}
+.footer h2{
+    font-size: 30px;
+    color: aqua;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+.us{
+  margin-inline-start: 50px;
+}
+.row h2{
+    color: aqua;
+    font-size:30px;
+}
+.us h2{
+    color: aqua;
+    font-size: 30px;
+}
+.us p{
+    font-size: 15px;
+    text-decoration: non;
+}
+.us h3{
+    color: aqua;
+    font-size: 20px;
+    
+}
+.team h2{
+    color: aqua;
+    font-size: 30px;
+    margin-bottom: 50px;
+    margin-inline-start: 50px;
+    padding: 25px;
+}
+.team h3{
+    color: aqua;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.team p{
+   font-size: 15px; 
+}
+.contact-header h1{
+    color: aqua;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.row p{
+    font-size: 15px;
+    text-decoration: non;
+}
+.row ul{
+    font-size: 15px;
+}
+.row h3{
+     color: aqua;
+    font-size: 30px;
+}
+.service-list{
+    font-size: 15px;
+}
+.map-section img{
+  width: 100%;
+}
+/* ===== MOBILE ===== */
+@media (max-width: 700px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* ================= RESPONSIVE ================= */
+@media(max-width: 700px){
+
+    .sample{
+        background-position: top center;
+        min-height: 80vh;
+    }}
+
+@media (max-width: 700px) {
+  
+}
+  

@@ -1,0 +1,201 @@
+/* ======= General Reset ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ======= Body & Page ======= */
+body {
+    background: radial-gradient(floralwhite, darkcyan);
+    color: white;
+    line-height: 1.5;
+}
+
+/* ======= Navbar ======= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkkhaki;
+    padding: 5px;
+}
+
+.logo img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+nav a {
+    color: floralwhite;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 40px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: aqua;
+}
+
+/* ======= Sections ======= */
+.row, #about, #services, #team, #fleet, #contact {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.col-2 {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* ======= Home & About Images ======= */
+.col-2 img {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.col-2 h2 {
+    color: aqua;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.col-2 p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* ======= Video & Audio ======= */
+video, audio {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* ======= Services Section ======= */
+.service-list {
+    list-style: disc inside;
+    margin-top: 10px;
+    padding-left: 0;
+}
+
+.service-list li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* ======= Team Section ======= */
+.team-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+    padding: 20px 0;
+.team h2{
+    color: darkcyan;
+}
+}
+
+.team-member img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+}
+
+.team-member h3 {
+    color: aqua;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.team-member p {
+    color: white;
+    font-size: 16px;
+}
+
+/* ======= Fleet Section ======= */
+.fleet-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.fleet-gallery img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* ======= Contact Form ======= */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: darkkhaki;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: aqua;
+    
+}
+
+/* ======= Footer ======= */
+.footer {
+    background-color: darkkhaki;
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+}
+
+.footer h2 {
+    color: darkcyan;
+    margin-bottom: 10px;
+}
+
+.footer .socials a {
+    color: blue;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer .socials a:hover {
+    color: aqua;
+}
+
+/* ======= Responsive ======= */
+@media screen and (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
